@@ -1,0 +1,2 @@
+[console_scripts]
+server = ai_server_admin.server.app:main
