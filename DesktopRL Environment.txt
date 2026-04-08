@@ -3,6 +3,6 @@ docker build -t ai_contest_arena-env:latest .
 docker run -d -p 8000:8000 --name contest_arena ai_contest_arena-env:latest
 
 $env:API_BASE_URL = "https://router.huggingface.co/v1"
-$env:HF_TOKEN     = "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"
+$env:HF_TOKEN     = "your_hf_token_here"
 $env:MODEL_NAME   = "google/gemma-4-31B-it:novita"
 python inference.py
