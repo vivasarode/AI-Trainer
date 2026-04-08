@@ -13,7 +13,7 @@ def greet_json():
     return {"Hello": "World!"}
 
 try:
-    from openenv.core.env_server.http_server import create_app
+    from openenv.core import create_app  # type: ignore[import]
 except Exception as e:  # pragma: no cover
     raise ImportError(
         "openenv is required. Install dependencies with '\n    uv sync\n'"
