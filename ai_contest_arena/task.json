@@ -1,0 +1,17 @@
+[
+  {
+    "id": "task_1_coding",
+    "prompt": "Write a Python function named `is_even(n)` that returns True if a number is even, and False if it is odd. Only output the code.",
+    "rubric": "The answer must contain a valid Python function named is_even. Return 1.0 if correct, else 0.0."
+  },
+  {
+    "id": "task_2_logic",
+    "prompt": "Explain the core concept of 'Quantum Computing' in exactly one simple sentence.",
+    "rubric": "The answer must be exactly one sentence and mention qubits or superposition/entanglement. Return 1.0 for perfect, 0.5 for okay, 0.0 for wrong."
+  },
+  {
+    "id": "task_3_general",
+    "prompt": "What is the capital city of France? Answer in one word.",
+    "rubric": "The answer must be 'Paris'. Return 1.0 if correct, else 0.0."
+  }
+]

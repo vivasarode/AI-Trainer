@@ -1,0 +1,2 @@
+[console_scripts]
+server = ai_contest_arena.server.app:main

@@ -1,0 +1,44 @@
+# Python virtual environments (Windows & Unix)
+.venv/
+venv/
+env/
+ENV/
+.env/
+
+# uv cache
+.uv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Test & coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Inference script (runs outside the container)
+inference.py
